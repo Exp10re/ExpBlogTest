@@ -7,6 +7,7 @@
 - 页面模板：`templates/post.html`、`templates/index.html`
 - 生成结果：`posts/*.html`、`index.html`
 - 样式与图片：`assets/`
+- 首页搜索：`assets/blog-search.js`，索引由构建生成到 `assets/search-index.js`
 
 ## 写文章
 

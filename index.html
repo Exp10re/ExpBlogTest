@@ -34,14 +34,27 @@
       <p class="lede">这里记录阅读、代码，以及生活里那些值得停下来想一想的小事。更新不快，但会一直写。</p>
     </section>
 
+    <section class="site-search" aria-label="搜索文章">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-4.2-4.2"></path>
+        </svg>
+        <input id="siteSearch" type="search" placeholder="搜索标题或正文…" autocomplete="off" aria-label="搜索文章">
+        <button id="siteSearchClear" class="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
+      </div>
+      <div id="siteCategories" class="site-categories" aria-label="按分类筛选"></div>
+      <p id="siteSearchMeta" class="site-search-meta" aria-live="polite"></p>
+    </section>
+
     <section class="post-index" aria-labelledby="latest-posts">
       <div class="section-head">
         <h2 id="latest-posts">最近更新</h2>
-        <span>共 5 篇</span>
+        <span id="postCount">共 5 篇</span>
       </div>
 
-      <ol class="post-list">
-        <li>
+      <ol class="post-list" id="postList">
+        <li data-slug="i-am-cat" data-category="随笔">
           <a class="post-card" href="posts/i-am-cat.html">
             <div class="post-date">
               <time datetime="2026-11-26">2026.11.26</time>
@@ -55,7 +68,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-slug="i-am-god" data-category="游戏">
           <a class="post-card" href="posts/i-am-god.html">
             <div class="post-date">
               <time datetime="2026-11-26">2026.11.26</time>
@@ -69,7 +82,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-slug="hello-world" data-category="随笔">
           <a class="post-card" href="posts/hello-world.html">
             <div class="post-date">
               <time datetime="2026-11-26">2026.11.26</time>
@@ -83,7 +96,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-slug="why-static-site" data-category="折腾">
           <a class="post-card" href="posts/why-static-site.html">
             <div class="post-date">
               <time datetime="2026-11-20">2026.11.20</time>
@@ -97,7 +110,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-slug="small-things" data-category="生活">
           <a class="post-card" href="posts/small-things.html">
             <div class="post-date">
               <time datetime="2026-11-12">2026.11.12</time>
@@ -111,6 +124,7 @@
           </a>
         </li>
       </ol>
+      <p id="searchEmpty" class="search-empty" hidden>没有找到匹配的文章。</p>
     </section>
   </main>
 
@@ -118,5 +132,8 @@
     <p>© 2026 日常</p>
     <p>用文字抵抗遗忘 · <a href="about.html">关于本站</a></p>
   </footer>
+
+  <script src="assets/search-index.js"></script>
+  <script src="assets/blog-search.js"></script>
 </body>
 </html>
