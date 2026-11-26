@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{SITE_TITLE}}</title>
+  <meta name="description" content="{{SITE_DESCRIPTION}}">
+  <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="{{SITE_NAME}}">
+  <meta property="og:description" content="{{SITE_DESCRIPTION}}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="{{SITE_NAME}} · 首页">
+      <span class="brand-mark" aria-hidden="true">{{SITE_MARK}}</span>
+      <span>{{SITE_NAME}}</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html" aria-current="page">文章</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="site-title">
+      <p class="eyebrow">{{HERO_EYEBROW}}</p>
+      <h1 id="site-title">{{HERO_TITLE}}</h1>
+      <p class="lede">{{HERO_LEDE}}</p>
+    </section>
+
+    <section class="post-index" aria-labelledby="latest-posts">
+      <div class="section-head">
+        <h2 id="latest-posts">最近更新</h2>
+        <span>共 {{POST_COUNT}} 篇</span>
+      </div>
+
+      <ol class="post-list">
+{{POST_LIST}}
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{YEAR}} {{SITE_NAME}}</p>
+    <p>{{TAGLINE}} · <a href="about.html">关于本站</a></p>
+  </footer>
+</body>
+</html>

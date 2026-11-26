@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} · {{SITE_NAME}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="{{SITE_URL}}/posts/{{SLUG}}.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="../index.html" aria-label="{{SITE_NAME}} · 首页">
+      <span class="brand-mark" aria-hidden="true">{{SITE_MARK}}</span>
+      <span>{{SITE_NAME}}</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">文章</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="article-nav" aria-label="返回文章列表">
+      <a href="../index.html">← 所有文章</a>
+    </nav>
+
+    <article>
+      <header class="post-header">
+        <p class="kicker">{{CATEGORY}}</p>
+        <h1>{{TITLE}}</h1>
+        <p class="post-meta">
+          <time datetime="{{DATE_ISO}}">{{DATE_DISPLAY}}</time>
+          <span aria-hidden="true">·</span>
+          <span>约 {{READING}} 分钟</span>
+        </p>
+      </header>
+
+      <div class="prose">
+{{CONTENT}}
+      </div>
+    </article>
+{{POST_FOOTER}}
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{YEAR}} {{SITE_NAME}}</p>
+    <p>{{TAGLINE}} · <a href="../about.html">关于本站</a></p>
+  </footer>
+</body>
+</html>
