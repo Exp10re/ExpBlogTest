@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>为什么我把博客做成静态网站 · 日常</title>
+  <meta name="description" content="没有数据库，没有后台，也没有构建步骤。几个 HTML 文件，加上一点 CSS，就足够装下一个人的表达欲。">
+  <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="../index.html" aria-label="日常 · 首页">
+      <span class="brand-mark" aria-hidden="true">日</span>
+      <span>日常</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">文章</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="article-nav" aria-label="返回文章列表">
+      <a href="../index.html">← 所有文章</a>
+    </nav>
+
+    <article>
+      <header class="post-header">
+        <p class="kicker">折腾</p>
+        <h1>为什么我把博客做成静态网站</h1>
+        <p class="post-meta">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <span aria-hidden="true">·</span>
+          <span>约 5 分钟</span>
+        </p>
+      </header>
+
+      <div class="prose">
+        <p class="lead">在决定用哪种方式搭博客之前，我先问了自己一个问题：五年后，我还愿意维护它吗？</p>
+
+        <h2>我试过的东西</h2>
+
+        <p>最早用过博客平台，注册就能写，但页面总带着别人的影子；后来折腾过 WordPress，插件、主题、数据库、备份，像在维护一间不断漏水的房子。</p>
+
+        <p>我并不是说它们不好。只是对我这种更新频率不高、又不想花时间运维的人来说，成本有点高。</p>
+
+        <h2>静态网站的好处</h2>
+
+        <p>现在这个博客，本质上就是几个 HTML 文件加一份 CSS。没有数据库，没有后台，也没有构建步骤。</p>
+
+        <ul>
+          <li><strong>快。</strong>打开就是文字，不用等接口返回。</li>
+          <li><strong>便宜。</strong>GitHub Pages 免费托管，连服务器都不用租。</li>
+          <li><strong>安全。</strong>没有后台和数据库，也就没什么可被攻破的。</li>
+          <li><strong>好迁移。</strong>整个文件夹复制走，换到任何静态托管平台都能用。</li>
+          <li><strong>能放很久。</strong>HTML 和 CSS 大概比大多数框架活得久。</li>
+        </ul>
+
+        <h2>它是怎么工作的</h2>
+
+        <p>写一篇新文章，就是复制一个旧页面，改掉标题和正文，再在首页加一张卡片。听起来原始，但对我来说刚刚好。</p>
+
+        <pre><code>blog/
+├── index.html
+├── about.html
+├── assets/
+│   └── style.css
+└── posts/
+    ├── hello-world.html
+    └── why-static-site.html</code></pre>
+
+        <p>把文件夹上传到 GitHub，在仓库设置里打开 <a href="https://pages.github.com/" rel="noopener">GitHub Pages</a>，几分钟后它就有了一个公开地址。整个过程不需要服务器，也不需要懂部署。</p>
+
+        <h2>代价是什么</h2>
+
+        <p>没有评论、没有搜索、没有阅读统计——除非以后愿意自己加。每写一篇文章都要手动改两个地方：新建一个页面，和首页的列表。</p>
+
+        <p>但换个角度想，这些「缺失」也让它保持简单。博客最重要的是文章，而不是功能列表。</p>
+
+        <p>如果哪天这个博客停止更新，至少它不会因为欠费或者插件冲突而消失。它会安静地待在那儿，像一本放在书架上的旧笔记。</p>
+
+        <p>对我来说，这就够了。</p>
+      </div>
+    </article>
+
+    <footer class="post-footer">
+      <p>谢谢读到这里。</p>
+      <a href="../index.html">返回文章列表 <span aria-hidden="true">→</span></a>
+    </footer>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 日常</p>
+    <p>用文字抵抗遗忘 · <a href="../about.html">关于本站</a></p>
+  </footer>
+</body>
+</html>
