@@ -470,6 +470,19 @@ a {
   border-radius: 8px;
 }
 
+.prose figure {
+  margin: 1.8em 0;
+}
+
+.prose figure:first-child {
+  margin-top: 0;
+}
+
+.prose figure img {
+  display: block;
+  width: 100%;
+}
+
 .prose figcaption {
   margin-top: 0.6em;
   color: var(--faint);
